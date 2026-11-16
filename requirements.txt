@@ -1,0 +1,12 @@
+numpy
+scipy
+librosa
+soundfile
+pandas
+scikit-learn
+matplotlib
+tqdm
+requests
+tensorflow-cpu
+pyarrow
+gdown
