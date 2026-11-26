@@ -56,6 +56,38 @@ Optimizer and learning rate are not stated.
   70:30 split, so the same speakers appear in both train and test. This probably inflates accuracy.
 - The paper reports one split only, with no cross-validation and no variance.
 
+## Our results with the paper's protocol (mean of 5 random 70:30 splits)
+
+| Dataset | n | Model 1 MFCC | Model 2 MFMC | Model 3 Concat | Paper M3 |
+|---|---|---|---|---|---|
+| EMO-DB | 12 / 24 / 30 | 56.0 / 61.2 / 63.9 | 55.7 / 66.3 / 64.5 | 58.1 / 67.2 / 63.6 | 92.5 / 94.4 / 95.6 |
+| EMOVO | 12 / 24 / 30 | 48.4 / 58.2 / 59.8 | 57.1 / 59.2 / 64.4 | 53.3 / 58.0 / 61.9 | 94.9 / 97.2 / 99.4 |
+| SAVEE | 12 / 24 / 30 | 45.0 / 50.8 / 55.3 | 46.1 / 49.4 / 51.2 | 47.9 / 56.0 / 59.4 | 87.5 / 91.7 / 91.0 |
+| RAVDESS | 12 / 24 / 30 | 44.6 / 51.9 / 50.4 | 47.8 / 55.2 / 56.4 | 44.5 / 51.9 / 49.6 | 95.6 / 98.1 / 97.0 |
+
+Training accuracy is about 95–100 % for every model, so all three overfit. Changing the unstated
+settings (SGDM + L2, 'same' padding) does not close the gap (EMO-DB n=30: 61–68 %). An RBF-SVM on
+the same features gets 60–79 %, close to Ancilin & Milton's published MFMC+SVM numbers, which suggests
+the features are correct. Figures are in `results/figures/` (`python src/evaluate.py`).
+
+## Day 4: improvements and speaker-independent evaluation (Model 3, n = 30)
+
+| Test accuracy % | EMO-DB | EMOVO | SAVEE | RAVDESS |
+|---|---|---|---|---|
+| Paper (Table 16) | 95.6 | 99.4 | 91.0 | 97.0 |
+| Ours, paper protocol | 63.6 | 61.9 | 59.4 | 49.6 |
+| + early stopping (15 % val), L2 1e-3, input noise | 64.2 | 47.3 | 51.5 | 45.1 |
+| + white-noise augmentation (SNR 10–30 dB, train only) | 62.0 | 43.8 | 52.2 | 46.3 |
+| Unseen speakers, paper protocol | 55.0 | 25.6 | 37.5 | 37.5 |
+| Unseen speakers, improved + aug. | 55.6 | 21.5 | 36.2 | 36.1 |
+| SVM (MFCC+MFMC), random split | 78.6 | 80.5 | 73.8 | 74.4 |
+| SVM (MFCC+MFMC), unseen speakers | 60.9 | 28.1 | 40.8 | 46.8 |
+
+The improvements do not close the gap: with about 300–400 training clips, holding out validation data costs
+more than regularisation gains. Holding out whole speakers (GroupKFold) drops every model by 8–40 points,
+which shows that the paper's random split inflates accuracy. Full table: `results/final_table.csv`;
+figure: `results/figures/final_comparison.png`. Re-run everything with `run_day4.ps1`.
+
 ## Four-day plan
 
 | Day | Work |
@@ -74,6 +106,19 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe src\datasets.py           # class counts
 .\.venv\Scripts\python.exe src\extract_features.py   # data/features/<dataset>_<n>.npz
 ```
+
+### Training (Day 2+)
+
+```powershell
+.\.venv\Scripts\python.exe src\train.py --models m1 m2      # Model 1 + Model 2, all datasets, 5 seeds
+.\.venv\Scripts\python.exe src\train.py --models m3         # concatenated Model 3
+.\.venv\Scripts\python.exe src\summarize.py                 # ours vs Table 16 -> results/summary.csv
+```
+
+Protocol: z-score normalisation fitted on the training part only, stratified random 70:30 split,
+Adam (lr 1e-3), batch 128, 100 epochs, test accuracy of the final network.
+Each configuration is repeated over 5 random splits (seeds 0–4) and reported as mean ± std
+and best. The paper reports a single split. `train.py` resumes where it stopped.
 
 Sources: RAVDESS from Zenodo, EMO-DB from the official site, EMOVO from a Google
 Drive copy (the one used by the Hugging Face loader `confit/emovo`), and SAVEE from

@@ -1,0 +1,200 @@
+﻿=== start 11/21/2026 10:00:53
+
+[ravdess] n=12: 1440 x 144 features, 8 classes, sr=[48000] -> ravdess_12_noisy.npz
+[ravdess] n=24: 1440 x 288 features, 8 classes, sr=[48000] -> ravdess_24_noisy.npz
+[ravdess] n=30: 1440 x 360 features, 8 classes, sr=[48000] -> ravdess_30_noisy.npz
+
+
+
+[spk_paper] m1 emodb    n=30 seed=0  acc=45.3  f1=39.3  train=99.1  ep=100  (32s)
+[spk_paper] m1 emodb    n=30 seed=1  acc=57.0  f1=52.5  train=100.0  ep=100  (21s)
+[spk_paper] m1 emodb    n=30 seed=2  acc=57.7  f1=56.9  train=100.0  ep=100  (22s)
+[spk_paper] m1 emodb    n=30 seed=3  acc=57.0  f1=55.7  train=99.8  ep=100  (48s)
+[spk_paper] m1 emodb    n=30 seed=4  acc=45.9  f1=36.3  train=99.8  ep=100  (43s)
+[spk_paper] m1 emovo    n=30 seed=0  acc=20.4  f1=18.3  train=100.0  ep=100  (20s)
+[spk_paper] m1 emovo    n=30 seed=1  acc=20.4  f1=23.1  train=99.8  ep=100  (22s)
+[spk_paper] m1 emovo    n=30 seed=2  acc=26.5  f1=21.5  train=100.0  ep=100  (24s)
+[spk_paper] m1 emovo    n=30 seed=3  acc=38.8  f1=35.2  train=99.6  ep=100  (26s)
+[spk_paper] m1 emovo    n=30 seed=4  acc=19.4  f1=9.9  train=99.6  ep=100  (34s)
+[spk_paper] m1 savee    n=30 seed=0  acc=23.3  f1=23.1  train=100.0  ep=100  (26s)
+[spk_paper] m1 savee    n=30 seed=1  acc=31.7  f1=28.8  train=99.7  ep=100  (28s)
+[spk_paper] m1 savee    n=30 seed=2  acc=48.3  f1=45.2  train=100.0  ep=100  (28s)
+[spk_paper] m1 savee    n=30 seed=3  acc=45.8  f1=36.5  train=100.0  ep=100  (25s)
+[spk_paper] m1 ravdess  n=30 seed=0  acc=35.7  f1=32.1  train=98.9  ep=100  (48s)
+[spk_paper] m1 ravdess  n=30 seed=1  acc=38.7  f1=36.8  train=98.9  ep=100  (48s)
+[spk_paper] m1 ravdess  n=30 seed=2  acc=41.7  f1=40.8  train=99.0  ep=100  (38s)
+[spk_paper] m1 ravdess  n=30 seed=3  acc=38.7  f1=36.8  train=99.3  ep=100  (46s)
+[spk_paper] m1 ravdess  n=30 seed=4  acc=32.1  f1=31.0  train=98.5  ep=100  (50s)
+[spk_paper] m2 emodb    n=30 seed=0  acc=53.8  f1=46.3  train=99.8  ep=100  (24s)
+[spk_paper] m2 emodb    n=30 seed=1  acc=63.6  f1=56.2  train=100.0  ep=100  (38s)
+[spk_paper] m2 emodb    n=30 seed=2  acc=58.7  f1=60.4  train=100.0  ep=100  (36s)
+[spk_paper] m2 emodb    n=30 seed=3  acc=54.2  f1=52.2  train=99.5  ep=100  (36s)
+[spk_paper] m2 emodb    n=30 seed=4  acc=53.2  f1=45.2  train=99.5  ep=100  (35s)
+[spk_paper] m2 emovo    n=30 seed=0  acc=21.4  f1=18.4  train=100.0  ep=100  (29s)
+[spk_paper] m2 emovo    n=30 seed=1  acc=27.6  f1=25.5  train=100.0  ep=100  (55s)
+[spk_paper] m2 emovo    n=30 seed=2  acc=28.6  f1=21.0  train=99.8  ep=100  (36s)
+[spk_paper] m2 emovo    n=30 seed=3  acc=29.6  f1=24.2  train=99.6  ep=100  (57s)
+[spk_paper] m2 emovo    n=30 seed=4  acc=16.3  f1=8.9  train=99.2  ep=100  (107s)
+[spk_paper] m2 savee    n=30 seed=0  acc=25.0  f1=7.3  train=99.7  ep=100  (50s)
+[spk_paper] m2 savee    n=30 seed=1  acc=25.0  f1=19.9  train=99.4  ep=100  (47s)
+[spk_paper] m2 savee    n=30 seed=2  acc=45.8  f1=32.5  train=99.7  ep=100  (36s)
+[spk_paper] m2 savee    n=30 seed=3  acc=44.2  f1=32.9  train=99.4  ep=100  (32s)
+[spk_paper] m2 ravdess  n=30 seed=0  acc=41.3  f1=40.2  train=97.3  ep=100  (59s)
+[spk_paper] m2 ravdess  n=30 seed=1  acc=42.7  f1=41.3  train=98.1  ep=100  (47s)
+[spk_paper] m2 ravdess  n=30 seed=2  acc=39.3  f1=38.4  train=98.0  ep=100  (67s)
+[spk_paper] m2 ravdess  n=30 seed=3  acc=40.3  f1=38.3  train=98.7  ep=100  (48s)
+[spk_paper] m2 ravdess  n=30 seed=4  acc=32.5  f1=32.0  train=98.6  ep=100  (61s)
+[spk_paper] m3 emodb    n=30 seed=0  acc=53.8  f1=46.3  train=94.4  ep=100  (42s)
+[spk_paper] m3 emodb    n=30 seed=1  acc=62.6  f1=61.5  train=97.0  ep=100  (41s)
+[spk_paper] m3 emodb    n=30 seed=2  acc=53.8  f1=49.8  train=95.8  ep=100  (44s)
+[spk_paper] m3 emodb    n=30 seed=3  acc=61.7  f1=57.3  train=96.7  ep=100  (51s)
+[spk_paper] m3 emodb    n=30 seed=4  acc=43.2  f1=35.5  train=94.8  ep=100  (45s)
+[spk_paper] m3 emovo    n=30 seed=0  acc=20.9  f1=17.7  train=87.0  ep=100  (49s)
+[spk_paper] m3 emovo    n=30 seed=1  acc=31.6  f1=24.6  train=96.7  ep=100  (50s)
+[spk_paper] m3 emovo    n=30 seed=2  acc=23.5  f1=16.5  train=96.5  ep=100  (42s)
+[spk_paper] m3 emovo    n=30 seed=3  acc=34.7  f1=30.1  train=97.3  ep=100  (42s)
+[spk_paper] m3 emovo    n=30 seed=4  acc=17.3  f1=11.3  train=94.7  ep=100  (41s)
+[spk_paper] m3 savee    n=30 seed=0  acc=25.0  f1=14.1  train=96.1  ep=100  (36s)
+[spk_paper] m3 savee    n=30 seed=1  acc=24.2  f1=17.8  train=96.4  ep=100  (39s)
+[spk_paper] m3 savee    n=30 seed=2  acc=57.5  f1=52.8  train=95.6  ep=100  (47s)
+[spk_paper] m3 savee    n=30 seed=3  acc=43.3  f1=36.2  train=96.7  ep=100  (42s)
+[spk_paper] m3 ravdess  n=30 seed=0  acc=38.3  f1=36.0  train=94.8  ep=100  (75s)
+[spk_paper] m3 ravdess  n=30 seed=1  acc=34.3  f1=33.7  train=95.1  ep=100  (52s)
+[spk_paper] m3 ravdess  n=30 seed=2  acc=39.7  f1=38.9  train=95.3  ep=100  (47s)
+[spk_paper] m3 ravdess  n=30 seed=3  acc=37.3  f1=34.9  train=94.4  ep=100  (56s)
+[spk_paper] m3 ravdess  n=30 seed=4  acc=37.9  f1=35.0  train=96.0  ep=100  (57s)
+
+
+
+[improved] m1 emodb    n=30 seed=0  acc=56.5  f1=53.3  train=100.0  ep=118  (30s)
+[improved] m1 emodb    n=30 seed=1  acc=64.0  f1=59.2  train=100.0  ep=190  (62s)
+[improved] m1 emodb    n=30 seed=2  acc=58.4  f1=57.0  train=100.0  ep=91  (26s)
+[improved] m1 emodb    n=30 seed=3  acc=66.5  f1=65.3  train=100.0  ep=134  (32s)
+[improved] m1 emodb    n=30 seed=4  acc=62.7  f1=60.7  train=100.0  ep=111  (24s)
+[improved] m1 emovo    n=30 seed=0  acc=47.5  f1=48.4  train=99.7  ep=111  (23s)
+[improved] m1 emovo    n=30 seed=1  acc=61.0  f1=60.4  train=100.0  ep=175  (42s)
+[improved] m1 emovo    n=30 seed=2  acc=60.5  f1=59.6  train=100.0  ep=105  (30s)
+[improved] m1 emovo    n=30 seed=3  acc=50.3  f1=50.2  train=100.0  ep=90  (25s)
+[improved] m1 emovo    n=30 seed=4  acc=55.4  f1=55.3  train=100.0  ep=122  (28s)
+[improved] m1 savee    n=30 seed=0  acc=50.0  f1=45.5  train=99.6  ep=83  (26s)
+[improved] m1 savee    n=30 seed=1  acc=47.2  f1=42.8  train=100.0  ep=103  (34s)
+[improved] m1 savee    n=30 seed=2  acc=51.4  f1=48.4  train=100.0  ep=86  (18s)
+[improved] m1 savee    n=30 seed=3  acc=53.5  f1=49.5  train=99.6  ep=104  (20s)
+[improved] m1 savee    n=30 seed=4  acc=50.7  f1=46.9  train=99.6  ep=82  (38s)
+[improved] m1 ravdess  n=30 seed=0  acc=41.2  f1=39.9  train=98.2  ep=57  (38s)
+[improved] m1 ravdess  n=30 seed=1  acc=47.5  f1=46.2  train=97.5  ep=63  (47s)
+[improved] m1 ravdess  n=30 seed=2  acc=50.0  f1=48.4  train=98.9  ep=70  (46s)
+[improved] m1 ravdess  n=30 seed=3  acc=52.3  f1=49.7  train=98.7  ep=103  (60s)
+[improved] m1 ravdess  n=30 seed=4  acc=45.8  f1=44.4  train=98.2  ep=59  (70s)
+[improved] m2 emodb    n=30 seed=0  acc=59.6  f1=54.7  train=99.7  ep=110  (83s)
+[improved] m2 emodb    n=30 seed=1  acc=54.0  f1=46.5  train=98.4  ep=88  (51s)
+[improved] m2 emodb    n=30 seed=2  acc=62.7  f1=57.9  train=99.7  ep=115  (76s)
+[improved] m2 emodb    n=30 seed=3  acc=60.9  f1=56.6  train=99.7  ep=108  (48s)
+[improved] m2 emodb    n=30 seed=4  acc=62.7  f1=62.0  train=99.7  ep=107  (43s)
+[improved] m2 emovo    n=30 seed=0  acc=68.4  f1=67.8  train=98.3  ep=169  (54s)
+[improved] m2 emovo    n=30 seed=1  acc=65.0  f1=64.2  train=99.1  ep=153  (48s)
+[improved] m2 emovo    n=30 seed=2  acc=72.3  f1=72.1  train=100.0  ep=201  (61s)
+[improved] m2 emovo    n=30 seed=3  acc=69.5  f1=69.3  train=98.6  ep=163  (53s)
+[improved] m2 emovo    n=30 seed=4  acc=65.0  f1=65.4  train=99.1  ep=148  (59s)
+[improved] m2 savee    n=30 seed=0  acc=29.2  f1=13.0  train=89.8  ep=53  (45s)
+[improved] m2 savee    n=30 seed=1  acc=47.9  f1=46.1  train=98.9  ep=142  (62s)
+[improved] m2 savee    n=30 seed=2  acc=48.6  f1=41.9  train=98.9  ep=112  (42s)
+[improved] m2 savee    n=30 seed=3  acc=47.2  f1=38.9  train=97.2  ep=94  (38s)
+[improved] m2 savee    n=30 seed=4  acc=51.4  f1=46.4  train=99.6  ep=169  (74s)
+[improved] m2 ravdess  n=30 seed=0  acc=54.9  f1=54.4  train=89.1  ep=86  (64s)
+[improved] m2 ravdess  n=30 seed=1  acc=58.6  f1=58.6  train=92.9  ep=117  (90s)
+[improved] m2 ravdess  n=30 seed=2  acc=55.3  f1=54.4  train=92.1  ep=84  (96s)
+[improved] m2 ravdess  n=30 seed=3  acc=60.2  f1=59.4  train=91.5  ep=87  (213s)
+[improved] m2 ravdess  n=30 seed=4  acc=52.8  f1=52.2  train=90.9  ep=81  (129s)
+[improved] m3 emodb    n=30 seed=0  acc=60.9  f1=60.0  train=96.5  ep=121  (162s)
+=== start 11/21/2026 11:25:03
+
+[improved] m3 emodb    n=30 seed=1  acc=62.1  f1=56.1  train=95.0  ep=104  (79s)
+[improved] m3 emodb    n=30 seed=2  acc=62.1  f1=56.8  train=95.6  ep=96  (76s)
+[improved] m3 emodb    n=30 seed=3  acc=69.6  f1=69.4  train=97.5  ep=139  (97s)
+[improved] m3 emodb    n=30 seed=4  acc=66.5  f1=66.1  train=95.9  ep=108  (79s)
+[improved] m3 emovo    n=30 seed=0  acc=53.7  f1=54.4  train=92.8  ep=115  (81s)
+[improved] m3 emovo    n=30 seed=1  acc=18.6  f1=11.8  train=85.7  ep=67  (63s)
+[improved] m3 emovo    n=30 seed=2  acc=61.6  f1=61.9  train=94.8  ep=112  (98s)
+[improved] m3 emovo    n=30 seed=3  acc=50.3  f1=49.5  train=94.0  ep=107  (114s)
+[improved] m3 emovo    n=30 seed=4  acc=52.5  f1=51.9  train=95.4  ep=121  (94s)
+[improved] m3 savee    n=30 seed=0  acc=50.7  f1=49.2  train=91.9  ep=114  (92s)
+[improved] m3 savee    n=30 seed=1  acc=52.1  f1=48.5  train=90.9  ep=108  (69s)
+[improved] m3 savee    n=30 seed=2  acc=50.0  f1=45.5  train=91.6  ep=92  (9315s)
+=== start 11/21/2026 14:18:26
+
+[improved] m3 savee    n=30 seed=3  acc=48.6  f1=37.1  train=89.8  ep=76  (35s)
+[improved] m3 savee    n=30 seed=4  acc=56.2  f1=52.2  train=94.7  ep=115  (40s)
+[improved] m3 ravdess  n=30 seed=0  acc=51.4  f1=49.0  train=89.8  ep=84  (44s)
+[improved] m3 ravdess  n=30 seed=1  acc=41.7  f1=39.2  train=86.0  ep=62  (37s)
+[improved] m3 ravdess  n=30 seed=2  acc=49.8  f1=49.5  train=90.9  ep=83  (39s)
+[improved] m3 ravdess  n=30 seed=3  acc=49.5  f1=47.9  train=90.0  ep=79  (34s)
+[improved] m3 ravdess  n=30 seed=4  acc=33.1  f1=28.1  train=84.5  ep=60  (49s)
+
+
+
+[improved_aug] m3 emodb    n=30 seed=0  acc=65.8  f1=64.3  train=95.6  ep=87  (60s)
+[improved_aug] m3 emodb    n=30 seed=1  acc=63.4  f1=61.4  train=93.7  ep=83  (45s)
+[improved_aug] m3 emodb    n=30 seed=2  acc=60.9  f1=55.4  train=92.9  ep=74  (27s)
+[improved_aug] m3 emodb    n=30 seed=3  acc=57.1  f1=55.9  train=95.6  ep=99  (32s)
+[improved_aug] m3 emodb    n=30 seed=4  acc=62.7  f1=62.2  train=94.5  ep=86  (28s)
+[improved_aug] m3 emovo    n=30 seed=0  acc=44.1  f1=43.9  train=87.8  ep=63  (24s)
+[improved_aug] m3 emovo    n=30 seed=1  acc=15.8  f1=6.8  train=81.9  ep=55  (22s)
+[improved_aug] m3 emovo    n=30 seed=2  acc=55.9  f1=56.1  train=93.8  ep=86  (31s)
+[improved_aug] m3 emovo    n=30 seed=3  acc=50.8  f1=49.7  train=94.8  ep=89  (32s)
+[improved_aug] m3 emovo    n=30 seed=4  acc=52.5  f1=51.5  train=95.7  ep=79  (30s)
+[improved_aug] m3 savee    n=30 seed=0  acc=54.2  f1=46.5  train=82.3  ep=82  (31s)
+[improved_aug] m3 savee    n=30 seed=1  acc=45.8  f1=42.2  train=89.6  ep=81  (28s)
+[improved_aug] m3 savee    n=30 seed=2  acc=53.5  f1=50.8  train=91.9  ep=76  (26s)
+[improved_aug] m3 savee    n=30 seed=3  acc=54.2  f1=45.0  train=82.8  ep=59  (21s)
+[improved_aug] m3 savee    n=30 seed=4  acc=53.5  f1=49.0  train=83.7  ep=93  (30s)
+[improved_aug] m3 ravdess  n=30 seed=0  acc=44.9  f1=38.5  train=75.2  ep=60  (42s)
+[improved_aug] m3 ravdess  n=30 seed=1  acc=46.3  f1=40.6  train=79.3  ep=56  (38s)
+[improved_aug] m3 ravdess  n=30 seed=2  acc=47.0  f1=41.8  train=75.1  ep=54  (35s)
+[improved_aug] m3 ravdess  n=30 seed=3  acc=47.9  f1=43.2  train=75.6  ep=60  (40s)
+[improved_aug] m3 ravdess  n=30 seed=4  acc=45.4  f1=41.3  train=77.6  ep=62  (44s)
+
+
+
+[spk_improved_aug] m3 emodb    n=30 seed=0  acc=53.8  f1=49.4  train=95.9  ep=88  (31s)
+[spk_improved_aug] m3 emodb    n=30 seed=1  acc=62.6  f1=58.6  train=92.8  ep=79  (56s)
+[spk_improved_aug] m3 emodb    n=30 seed=2  acc=57.7  f1=54.6  train=92.9  ep=77  (57s)
+[spk_improved_aug] m3 emodb    n=30 seed=3  acc=59.8  f1=55.1  train=93.0  ep=78  (56s)
+[spk_improved_aug] m3 emodb    n=30 seed=4  acc=44.1  f1=35.6  train=95.7  ep=81  (58s)
+[spk_improved_aug] m3 emovo    n=30 seed=0  acc=17.9  f1=13.4  train=92.3  ep=91  (62s)
+[spk_improved_aug] m3 emovo    n=30 seed=1  acc=14.3  f1=3.7  train=85.8  ep=50  (1644s)
+[spk_improved_aug] m3 emovo    n=30 seed=2  acc=21.4  f1=20.0  train=95.4  ep=82  (67s)
+=== start 11/21/2026 15:17:56
+
+[spk_improved_aug] m3 emovo    n=30 seed=3  acc=36.7  f1=32.6  train=93.4  ep=68  (37s)
+[spk_improved_aug] m3 emovo    n=30 seed=4  acc=17.3  f1=9.3  train=96.0  ep=77  (64s)
+[spk_improved_aug] m3 savee    n=30 seed=0  acc=14.2  f1=7.7  train=95.9  ep=119  (58s)
+[spk_improved_aug] m3 savee    n=30 seed=1  acc=45.8  f1=39.6  train=84.3  ep=74  (53s)
+[spk_improved_aug] m3 savee    n=30 seed=2  acc=41.7  f1=36.0  train=87.4  ep=78  (32s)
+[spk_improved_aug] m3 savee    n=30 seed=3  acc=43.3  f1=34.8  train=91.8  ep=80  (35s)
+[spk_improved_aug] m3 ravdess  n=30 seed=0  acc=34.0  f1=29.9  train=74.2  ep=58  (51s)
+[spk_improved_aug] m3 ravdess  n=30 seed=1  acc=31.3  f1=29.0  train=79.1  ep=59  (52s)
+[spk_improved_aug] m3 ravdess  n=30 seed=2  acc=45.0  f1=38.4  train=70.2  ep=55  (46s)
+[spk_improved_aug] m3 ravdess  n=30 seed=3  acc=36.7  f1=32.6  train=81.9  ep=63  (52s)
+[spk_improved_aug] m3 ravdess  n=30 seed=4  acc=33.3  f1=30.3  train=79.0  ep=58  (46s)
+
+
+dataset           model  Paper (Table 16) Ours: paper protocol Ours: improved Ours: improved + noise aug. Speaker-indep.: paper protocol Speaker-indep.: improved + aug.
+  emodb     M1 MFCC-CNN              88.1           63.9 ┬▒ 2.3     61.6 ┬▒ 4.1                                                 52.6 ┬▒ 6.4                                
+  emodb     M2 MFMC-CNN              93.8           64.5 ┬▒ 3.9     60.0 ┬▒ 3.6                                                 56.7 ┬▒ 4.4                                
+  emodb       M3 Concat              95.6           63.6 ┬▒ 3.0     64.2 ┬▒ 3.7                  62.0 ┬▒ 3.2                     55.0 ┬▒ 7.8                      55.6 ┬▒ 7.2
+  emodb SVM (MFCC+MFMC)               NaN           78.6 ┬▒ 1.4                                                                60.9 ┬▒ 7.2                                
+  emovo     M1 MFCC-CNN              87.5           59.8 ┬▒ 2.6     54.9 ┬▒ 6.0                                                 25.1 ┬▒ 8.2                                
+  emovo     M2 MFMC-CNN              98.3           64.4 ┬▒ 4.0     68.0 ┬▒ 3.1                                                 24.7 ┬▒ 5.7                                
+  emovo       M3 Concat              99.4           61.9 ┬▒ 5.6    47.3 ┬▒ 16.6                 43.8 ┬▒ 16.3                     25.6 ┬▒ 7.3                      21.5 ┬▒ 8.9
+  emovo SVM (MFCC+MFMC)               NaN           80.5 ┬▒ 3.5                                                                28.1 ┬▒ 8.5                                
+  savee     M1 MFCC-CNN              74.3           55.3 ┬▒ 4.9     50.6 ┬▒ 2.3                                                37.3 ┬▒ 11.9                                
+  savee     M2 MFMC-CNN              90.3           51.2 ┬▒ 8.0     44.9 ┬▒ 8.9                                                35.0 ┬▒ 11.6                                
+  savee       M3 Concat              91.0           59.4 ┬▒ 4.2     51.5 ┬▒ 2.9                  52.2 ┬▒ 3.6                    37.5 ┬▒ 16.0                     36.2 ┬▒ 14.8
+  savee SVM (MFCC+MFMC)               NaN           73.8 ┬▒ 3.5                                                               40.8 ┬▒ 24.5                                
+ravdess     M1 MFCC-CNN              96.3           50.4 ┬▒ 3.2     47.4 ┬▒ 4.2                                                 37.4 ┬▒ 3.6                                
+ravdess     M2 MFMC-CNN              97.5           56.4 ┬▒ 1.7     56.3 ┬▒ 3.0                                                 39.2 ┬▒ 4.0                                
+ravdess       M3 Concat              97.0           49.6 ┬▒ 4.4     45.1 ┬▒ 7.7                  46.3 ┬▒ 1.2                     37.5 ┬▒ 2.0                      36.1 ┬▒ 5.3
+ravdess SVM (MFCC+MFMC)               NaN           74.4 ┬▒ 1.3                                                                46.8 ┬▒ 2.6                                
+wrote results/final_table.csv and results/figures/final_comparison.png
+=== done 11/21/2026 15:28:17

@@ -6,7 +6,9 @@ Writes data/features/<dataset>_<n>.npz containing
     classes  : label names (index = label)
     speakers : (N,) speaker ids      paths : source files
 
-Usage:  python src/extract_features.py [dataset ...]
+Usage:  python src/extract_features.py [dataset ...] [--noisy]
+        --noisy writes <dataset>_<n>_noisy.npz from white-noise-corrupted audio
+        (SNR 10-30 dB, same file order), used only as extra training data.
 """
 import sys
 
@@ -18,7 +20,15 @@ from datasets import load_index
 from features import functionals, load, mfcc, mfmc
 
 
-def extract_dataset(name):
+def add_white_noise(signal, rng, snr_db_range=(10, 30)):
+    """White-noise augmentation (as in the authors' Automatika 2024 follow-up)."""
+    snr = rng.uniform(*snr_db_range)
+    p_signal = np.mean(signal ** 2) + 1e-12
+    noise = rng.standard_normal(len(signal)) * np.sqrt(p_signal / 10 ** (snr / 10))
+    return (signal + noise).astype(np.float32)
+
+
+def extract_dataset(name, noisy=False):
     df = load_index(name)
     if df.empty:
         print(f"[{name}] no audio found in data/raw/{name} - skipped")
@@ -28,8 +38,11 @@ def extract_dataset(name):
 
     feats = {n: {"mfcc": [], "mfmc": []} for n in N_COEFFS}
     rates = set()
+    rng = np.random.default_rng(1234)
     for path in tqdm(df.path, desc=name, mininterval=5):
         signal, sr = load(path)
+        if noisy:
+            signal = add_white_noise(signal, rng)
         rates.add(sr)
         for n in N_COEFFS:
             feats[n]["mfcc"].append(functionals(mfcc(signal, sr, n)))
@@ -37,7 +50,7 @@ def extract_dataset(name):
 
     FEATURE_DIR.mkdir(parents=True, exist_ok=True)
     for n in N_COEFFS:
-        out = FEATURE_DIR / f"{name}_{n}.npz"
+        out = FEATURE_DIR / f"{name}_{n}{'_noisy' if noisy else ''}.npz"
         np.savez_compressed(
             out, y=y, classes=np.array(classes),
             speakers=df.speaker.to_numpy(), paths=df.path.to_numpy(),
@@ -47,5 +60,6 @@ def extract_dataset(name):
 
 
 if __name__ == "__main__":
-    for ds in sys.argv[1:] or DATASETS:
-        extract_dataset(ds)
+    args = [a for a in sys.argv[1:] if a != "--noisy"]
+    for ds in args or DATASETS:
+        extract_dataset(ds, noisy="--noisy" in sys.argv)
